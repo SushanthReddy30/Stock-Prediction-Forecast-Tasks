@@ -1,0 +1,8 @@
+flask==3.1.0 
+yfinance
+scikit-learn 
+matplotlib 
+pyngrok 
+flask-ngrok 
+streamlit==1.41.1 
+tensorflow==2.17.1
